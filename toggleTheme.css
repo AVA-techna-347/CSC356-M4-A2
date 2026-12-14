@@ -1,0 +1,59 @@
+/*/[Transitions]/*/
+
+body {
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}button{
+    margin:0;
+    padding: 0px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/*/[Button]/*/
+
+/* Light theme (default) */
+body.light {
+    background-color: #ffffff;
+    color: #747474;
+}
+
+/* Dark theme */
+body.dark {
+    background-color: #474747;
+    color: #ffffff;
+}
+
+/*/[Button]/*/
+
+/*-light-*/
+button.light{
+    background: linear-gradient(0deg, #9a9a9a, #ffffff);
+    color: #474747;
+}button.light:disabled{
+    background: linear-gradient(180deg, #9a9a9a, #ffffff);
+    color: #ff8a8a;
+}button.light:active{
+    background: linear-gradient(180deg, #9a9a9a, #ffffff);
+
+/*-dark-*/
+}button.dark{
+    background: linear-gradient(0deg, #474747, #747474);
+    color: #fff;
+}button.dark:disabled{
+    background: linear-gradient(180deg, #474747, #747474);
+    color: #ff8a8a;
+}button.dark:active{
+    background: linear-gradient(180deg, #474747, #747474);
+}
+
+header.dark{
+    background-image: linear-gradient(#747474dd, #474747dd);
+}header.light{
+    background-image: linear-gradient(#afafafdd, #949494dd);
+}
+
+nav.dark, main.dark, article.dark, footer.dark{
+    background-color: #474747;
+}nav.light, main.light, article.light, footer.light{
+    background-color: #ffffff;
+}
