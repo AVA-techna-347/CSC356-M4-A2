@@ -60,7 +60,7 @@ passStat.src = statusIcon[5];
 //===[Functions]===\\
 
 function getInput(event){
-    event.preventDefault();
+    //[DEBUG]: event.preventDefault();
 
     //---[Display Info]---\\
 

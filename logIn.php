@@ -7,7 +7,7 @@
         $userName = $_POST["inUserName"];
         $password = $_POST["inPass"];
         //NOTE: sql statement: looks for username + pass in tbl
-        $sql = "SELECT userID FROM csc356::m4-a2: user info [login] WHERE userName = $userName AND password = $password";
+        $sql = "SELECT userID FROM `csc356::m4-a2: user info [login]` WHERE userName = '$userName' AND password = '$password'";
         //NOTE: run query
         $result = mysqli_query($dbLink, $sql);
         //NOTE: convert query into array
@@ -15,6 +15,7 @@
         //NOTE: check if user logged in correctly / get record back
         if(isset($users)){
             $msg = "[TEST]: login Successful";
+            header("Location: Doodle%20Run.php");
         }else{
             $msg = "[TEST]: Failed to log in";
         }
@@ -80,7 +81,7 @@
                             <!--SUBSECT: User name (REQ) -->
                             <IMG class="statusIcon" id="userNameStat" src="">
                             <LABEL for="inUserName">User  Name: </LABEL>
-                            <INPUT type="text" id="inUserName"name="inUser">
+                            <INPUT type="text" id="inUserName" name="inUserName">
                             <DIV class="required" id="forUserName"></DIV>
                         </TD>
                     </TR>
